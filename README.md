@@ -1,3 +1,13 @@
+# OCHAGWU Browser for Windows (January 2027 project)
+
+**OCHAGWU edition by Isaac Ochagwu Ijachi.**
+
+Based on the open-source Min Browser project, used under the Apache-2.0 licence. Original authors, copyright notices and licence terms are retained in this repository (see LICENSE/NOTICE files) — this fork does not erase or claim their work.
+
+OCHAGWU direction: only ADD our discussed features on top of the upstream app; never remove upstream features. Distinct OCHAGWU branding will replace upstream trademarks before any release. No new Microsoft Store / Play Store app will be submitted from this fork before 20 January 2027; until then only updates to existing OCHAGWU apps.
+
+---
+
 # Min
 
 Min is a fast, minimal browser that protects your privacy. It includes an interface designed to minimize distractions, and features such as:
